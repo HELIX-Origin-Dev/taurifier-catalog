@@ -2,3 +2,5 @@
 id: github
 name: GitHub
 targetUrl: https://github.com
+backgroundColor: '#0d1117'
+fileDownloadOptions: {}

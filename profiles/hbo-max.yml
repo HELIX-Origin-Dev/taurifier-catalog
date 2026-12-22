@@ -4,4 +4,5 @@
 id: hbo-max
 name: HBO Max
 targetUrl: https://play.hbomax.com/
+backgroundColor: '#121212'
 enableEs3Apis: true

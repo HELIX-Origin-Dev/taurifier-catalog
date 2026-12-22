@@ -4,4 +4,8 @@
 id: x
 name: X
 targetUrl: https://x.com
+backgroundColor: '#000000'
+tray: 'true'
+fileDownloadOptions:
+  saveAs: true
 internalUrls: '.*(x\.com|twitter\.com).*'

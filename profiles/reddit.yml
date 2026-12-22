@@ -2,3 +2,6 @@
 id: reddit
 name: Reddit
 targetUrl: https://www.reddit.com
+backgroundColor: '#dae0e6'
+fileDownloadOptions:
+  saveAs: true

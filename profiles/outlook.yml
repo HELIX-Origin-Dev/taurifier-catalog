@@ -1,9 +1,12 @@
 # Outlook — premade catalogue profile (programmatic API shape).
 # Nativefier's browserwindowOptions (pop-outs) is dropped: Tauri
 # handles popup/new-window routing natively in the wrapper runtime.
+# Starts in the tray as a background mail client.
 id: outlook
 name: Outlook
 targetUrl: https://outlook.office.com/mail
+backgroundColor: '#ffffff'
+tray: start-in-tray
 internalUrls: '.*?(outlook.live.com|outlook.office365.com).*?'
 fileDownloadOptions:
   saveAs: true

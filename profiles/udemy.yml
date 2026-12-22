@@ -4,6 +4,8 @@
 id: udemy
 name: Udemy
 targetUrl: https://www.udemy.com/
+backgroundColor: '#ffffff'
+enableEs3Apis: true
 internalUrls: '.*?udemy.*?'
 fileDownloadOptions:
   saveAs: true

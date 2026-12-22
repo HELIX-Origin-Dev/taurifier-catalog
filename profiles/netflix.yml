@@ -1,7 +1,10 @@
 # Netflix — premade catalogue profile (programmatic API shape).
 # DRM is provided by the platform webview natively (no widevine flag
-# in Taurifier); WebGL2 is forced on for the player UI.
+# in Taurifier); WebGL2 is forced on for the player UI. No icon URL:
+# Netflix's largest official raster found is 64px (below the 144px
+# floor), so the icon falls through to discovery/bundled fallback.
 id: netflix
 name: Netflix
 targetUrl: https://www.netflix.com
+backgroundColor: '#141414'
 enableEs3Apis: true

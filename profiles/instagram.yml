@@ -2,3 +2,7 @@
 id: instagram
 name: Instagram
 targetUrl: https://www.instagram.com
+backgroundColor: '#ffffff'
+tray: 'true'
+fileDownloadOptions:
+  saveAs: true

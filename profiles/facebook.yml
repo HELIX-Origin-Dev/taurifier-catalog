@@ -4,3 +4,7 @@
 id: facebook
 name: Facebook
 targetUrl: https://www.facebook.com
+backgroundColor: '#ffffff'
+tray: 'true'
+fileDownloadOptions:
+  saveAs: true

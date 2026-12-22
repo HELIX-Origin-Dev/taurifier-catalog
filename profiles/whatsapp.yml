@@ -1,7 +1,11 @@
 # WhatsApp — premade catalogue profile (programmatic API shape).
 # Clears stale service-worker caches that break the session.
+# Starts in the tray as a background messenger.
 id: whatsapp
 name: WhatsApp
 targetUrl: https://web.whatsapp.com/
+backgroundColor: '#111b21'
+tray: start-in-tray
+fileDownloadOptions: {}
 inject:
   - assets/whatsapp.js

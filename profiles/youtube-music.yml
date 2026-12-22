@@ -1,7 +1,12 @@
 # YouTube Music — premade catalogue profile (programmatic API shape).
 # Official host is music.youtube.com; account flows cross over to
-# youtube.com, hence the internal-urls opt-in.
+# youtube.com, hence the internal-urls opt-in. Starts in the tray as
+# a background music player.
 id: youtube-music
 name: YouTube Music
 targetUrl: https://music.youtube.com
+backgroundColor: '#030303'
+tray: start-in-tray
+enableEs3Apis: true
+fileDownloadOptions: {}
 internalUrls: '.*(youtube\.com|music\.youtube\.com).*'

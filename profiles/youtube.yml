@@ -4,3 +4,7 @@
 id: youtube
 name: YouTube
 targetUrl: https://www.youtube.com
+backgroundColor: '#0f0f0f'
+tray: 'true'
+enableEs3Apis: true
+fileDownloadOptions: {}

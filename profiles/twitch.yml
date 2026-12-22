@@ -2,4 +2,6 @@
 id: twitch
 name: Twitch
 targetUrl: https://www.twitch.tv
+backgroundColor: '#0e0e10'
+tray: 'true'
 enableEs3Apis: true
