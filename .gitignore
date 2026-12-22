@@ -30,6 +30,9 @@ CLAUDE.md
 /.continue/
 /research/
 
+# ── Dependencies ───────────────────────────────────────────────────────────
+node_modules/
+
 # ── OS artifacts ───────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db

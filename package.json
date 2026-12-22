@@ -1,0 +1,13 @@
+{
+  "name": "taurifier-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Premade per-app profiles for Taurifier (consumed via --catalogue or the programmatic API)",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
+  }
+}
