@@ -1,0 +1,7 @@
+# X — premade catalogue profile (programmatic API shape).
+# Flows cross between x.com and legacy twitter.com hosts, hence the
+# internal-urls opt-in covering both.
+id: x
+name: X
+targetUrl: https://x.com
+internalUrls: '.*(x\.com|twitter\.com).*'

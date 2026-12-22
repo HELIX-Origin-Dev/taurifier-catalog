@@ -1,0 +1,4 @@
+# Instagram — premade catalogue profile (programmatic API shape).
+id: instagram
+name: Instagram
+targetUrl: https://www.instagram.com

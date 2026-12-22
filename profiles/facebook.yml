@@ -1,0 +1,6 @@
+# Facebook — premade catalogue profile (programmatic API shape).
+# Login pages are built-in internal patterns; media/assets share the
+# facebook.com registrable domain and stay in-app by default.
+id: facebook
+name: Facebook
+targetUrl: https://www.facebook.com

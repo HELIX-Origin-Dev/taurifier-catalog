@@ -1,0 +1,6 @@
+# YouTube — premade catalogue profile (programmatic API shape).
+# Google sign-in opens in the system browser by default
+# (--system-browser-auth); everything else stays in-app.
+id: youtube
+name: YouTube
+targetUrl: https://www.youtube.com

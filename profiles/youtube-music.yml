@@ -1,0 +1,7 @@
+# YouTube Music — premade catalogue profile (programmatic API shape).
+# Official host is music.youtube.com; account flows cross over to
+# youtube.com, hence the internal-urls opt-in.
+id: youtube-music
+name: YouTube Music
+targetUrl: https://music.youtube.com
+internalUrls: '.*(youtube\.com|music\.youtube\.com).*'

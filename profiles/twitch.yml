@@ -1,0 +1,5 @@
+# Twitch — premade catalogue profile (programmatic API shape).
+id: twitch
+name: Twitch
+targetUrl: https://www.twitch.tv
+enableEs3Apis: true

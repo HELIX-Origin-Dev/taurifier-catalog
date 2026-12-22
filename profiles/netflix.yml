@@ -1,0 +1,7 @@
+# Netflix — premade catalogue profile (programmatic API shape).
+# DRM is provided by the platform webview natively (no widevine flag
+# in Taurifier); WebGL2 is forced on for the player UI.
+id: netflix
+name: Netflix
+targetUrl: https://www.netflix.com
+enableEs3Apis: true
