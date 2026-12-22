@@ -1,0 +1,7 @@
+# HBO Max — premade catalogue profile (programmatic API shape).
+# Nativefier's widevine flag is dropped: platform webviews provide
+# DRM support natively where the content license allows.
+id: hbo-max
+name: HBO Max
+targetUrl: https://play.hbomax.com/
+enableEs3Apis: true

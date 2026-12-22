@@ -1,0 +1,6 @@
+# Google Sheets — premade catalogue profile (programmatic API shape).
+# Nativefier's userAgent preset is dropped: Tauri webviews serve the
+# stock platform UA by construction (no UA spoofing).
+id: google-sheets
+name: Google Sheets
+targetUrl: https://docs.google.com/spreadsheets

@@ -1,0 +1,7 @@
+# WhatsApp — premade catalogue profile (programmatic API shape).
+# Clears stale service-worker caches that break the session.
+id: whatsapp
+name: WhatsApp
+targetUrl: https://web.whatsapp.com/
+inject:
+  - assets/whatsapp.js

@@ -1,0 +1,9 @@
+# Outlook — premade catalogue profile (programmatic API shape).
+# Nativefier's browserwindowOptions (pop-outs) is dropped: Tauri
+# handles popup/new-window routing natively in the wrapper runtime.
+id: outlook
+name: Outlook
+targetUrl: https://outlook.office.com/mail
+internalUrls: '.*?(outlook.live.com|outlook.office365.com).*?'
+fileDownloadOptions:
+  saveAs: true

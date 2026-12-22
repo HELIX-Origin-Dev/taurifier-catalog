@@ -1,0 +1,7 @@
+# Window position — general recipe profile for any site (no own URL;
+# pass the target URL explicitly): persists window X/Y to
+# localStorage so window size/position survives restarts.
+id: window-position
+name: Remember window position
+inject:
+  - assets/window-position.js

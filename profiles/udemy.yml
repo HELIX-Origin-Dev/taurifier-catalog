@@ -1,0 +1,9 @@
+# Udemy — premade catalogue profile (programmatic API shape).
+# Nativefier's widevine flag is dropped: platform webviews provide
+# DRM support natively where the content license allows.
+id: udemy
+name: Udemy
+targetUrl: https://www.udemy.com/
+internalUrls: '.*?udemy.*?'
+fileDownloadOptions:
+  saveAs: true
