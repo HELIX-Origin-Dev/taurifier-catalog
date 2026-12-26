@@ -180,10 +180,16 @@ function splitFences(md) {
 /** GitHub-style dangerous-tag/attr stripping for raw HTML in authored
  *  Markdown (outside fenced code, where contents stay literal). */
 function stripDangerousHtml(text) {
-  return text
-    .replace(/<\/?(script|iframe|object|embed|form|style|link|meta|base|title)\b[^>]*>/gi, '')
-    .replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
-    .replace(/\b(href|src)(\s*=\s*)(["'])\s*javascript:[^"']*\3/gi, '$1$2$3#$3');
+  let out = text;
+  let prev;
+  do {
+    prev = out;
+    out = out
+      .replace(/<\/?(script|iframe|object|embed|form|style|link|meta|base|title)\b[^>]*>/gi, '')
+      .replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+      .replace(/\b(href|src)(\s*=\s*)(["'])\s*javascript:[^"']*\3/gi, '$1$2$3#$3');
+  } while (out !== prev);
+  return out;
 }
 
 function extractFootnoteDefs(text, defs) {
@@ -934,7 +940,13 @@ function hookHTML(name, root) {
   const raw = fs.readFileSync(resolved, 'utf8');
   // Empty or comment-only hooks count as absent: they only get
   // spliced when they contain real (non-commented-out) markup.
-  if (!raw.replace(/<!--[\s\S]*?-->/g, '').trim()) return '';
+  let stripped = raw;
+  let prev;
+  do {
+    prev = stripped;
+    stripped = stripped.replace(/<!--[\s\S]*?-->/g, '');
+  } while (stripped !== prev);
+  if (!stripped.trim()) return '';
   return applyTokens(raw, {
     ROOT: escapeHtml(root),
     ASSET_VERSION,
