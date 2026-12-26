@@ -1,0 +1,31 @@
+id: icon-switching
+name: Icon Switching
+category: branding
+summary: Scheduled or event-driven app icon switching with Linux desktop-entry shadow cleanup and Windows uninstall task cleanup hooks.
+version: 1.0.0
+status: experimental
+platforms:
+  - win32
+  - linux
+  - darwin
+overlays:
+  - source: overlays/linux/postinst.sh
+    target: src-tauri/linux/postinst.sh
+    mode: "0755"
+hooks:
+  nsisUninstall:
+    command: 'schtasks.exe /delete /tn "{{TASK_PATH}}" /f'
+    when: not-update
+params:
+  - name: APP_NAME
+    description: Display name used in managed Linux desktop-entry headers.
+    required: true
+  - name: STEM
+    description: Desktop-entry filename stem (without .desktop).
+    required: true
+  - name: HEADER_LABEL
+    description: Label matched in the "# Managed by <APP_NAME> <HEADER_LABEL>" desktop-entry header (e.g. "icon switching").
+    required: true
+  - name: TASK_PATH
+    description: Windows Task Scheduler task path deleted on uninstall (skipped on updates).
+    required: false

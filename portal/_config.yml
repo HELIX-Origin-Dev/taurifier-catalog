@@ -1,0 +1,58 @@
+# Taurifier Catalog — configuration for the Obsidian portal theme.
+# Docs + searchable Gallery built from profiles/ and features/.
+
+title: "Taurifier Catalog"
+description: "App profiles, general recipes, and opt-in feature packs for Taurifier 54.x."
+logo: /assets/images/logo.png
+color_scheme: dark
+
+aux_links:
+  Taurifier: https://github.com/HELIX-Origin-Dev/Taurifier
+  GitHub Org: https://github.com/HELIX-Origin-Dev
+
+org:
+  login: HELIX-Origin-Dev
+  display_name: HELIX Origin
+
+portal:
+  domain: taurifier-catalog.helix-origin.club
+  hub_url: https://www.helix-origin.club
+  health_worker_url: https://health.helix-origin.club/health
+  health_dashboard_url: https://health.helix-origin.club/
+  wildcard_docs_base: helix-origin.club
+
+features:
+  discussions: false
+  announcements: false
+  repo_catalog: false
+  domain_health: false
+  mermaid: true
+
+site:
+  cache_ttl_ms: 300000
+
+catalog:
+  excluded_repos: [.github]
+  excluded_health_hosts: []
+
+header:
+  brand_label: "Taurifier Catalog"
+
+footer:
+  content: HELIX Origin — taurifier-catalog.helix-origin.club
+
+search:
+  enabled: false
+
+heading_anchors: true
+
+collections:
+  docs:
+    label: Documentation
+    index_label: Docs
+    book_title: "Taurifier Catalog Documentation"
+    layout: docs
+    source: _docs
+    output: true
+    permalink: /:slug/
+    index: /

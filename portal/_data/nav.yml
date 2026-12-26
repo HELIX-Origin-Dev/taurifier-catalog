@@ -1,0 +1,9 @@
+- title: Home
+  url: /
+  nav_order: 1
+- title: Gallery
+  url: /gallery/
+  nav_order: 2
+- title: Docs
+  url: /docs/
+  nav_order: 3

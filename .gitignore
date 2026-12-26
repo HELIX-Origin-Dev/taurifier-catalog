@@ -33,6 +33,12 @@ CLAUDE.md
 # ── Dependencies ───────────────────────────────────────────────────────────
 node_modules/
 
+# ── Generated portal output ────────────────────────────────────────────────
+portal/_site/
+portal/data/catalog.json
+portal/assets/img/repos/
+portal/assets/js/site-config.generated.js
+
 # ── OS artifacts ───────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
