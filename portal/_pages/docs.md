@@ -19,5 +19,5 @@ hero:
 ---
 
 - [Getting Started](../getting-started/) — using `--catalogue` and `--feature` from the Taurifier CLI.
-- [Icon Switching](../icon-switching/) — enabling runtime/scheduled icon switching hooks without modifying Taurifier core.
 - [Feature Pack Schema](../feature-schema/) — manifest specification for `features/<id>/feature.yml`, overlays, hooks, and parameters.
+- Runtime plugin capabilities such as **Icon Switching** live in `Taurifier-Crates` (`crates/icon-switching`).
