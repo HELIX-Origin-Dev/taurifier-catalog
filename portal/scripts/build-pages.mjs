@@ -235,7 +235,11 @@ function stripDangerousAttrs(rawTag) {
       j = k;
     }
     if (attrLower.startsWith('on')) continue;
-    if ((attrLower === 'href' || attrLower === 'src') && val.trim().toLowerCase().startsWith('javascript:')) {
+    const valScheme = val.trim().toLowerCase();
+    if (
+      (attrLower === 'href' || attrLower === 'src') &&
+      (valScheme.startsWith('javascript:') || valScheme.startsWith('vbscript:') || valScheme.startsWith('data:'))
+    ) {
       out += `${ws}${attrName}${eq}${quote}#${quote}`;
     } else if (hasValue) {
       out += `${ws}${attrName}${eq}${quote}${val}${quote}`;
