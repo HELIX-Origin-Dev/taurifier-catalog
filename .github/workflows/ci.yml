@@ -1,4 +1,4 @@
-# CI — thin trigger into the org test gate (helix-test-lab), profile
+# CI — thin trigger into the org test gate (helix-forge), profile
 # `none` + custom command. Sibling data repos are lab-gated by design
 # (2026-12-22): validation is profile-schema-only and low-risk,
 # unlike Taurifier itself which gates in-repo.
@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   validate:
-    uses: HELIX-Origin-Dev/helix-test-lab/.github/workflows/test-matrix.yml@main
+    uses: HELIX-Origin-Dev/HELIX-Forge/.github/workflows/test-matrix.yml@main
     with:
       repository: ${{ github.repository }}
       ref: ${{ github.sha }}

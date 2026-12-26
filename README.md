@@ -23,7 +23,7 @@ await buildTaurifierApp({ catalogue: "outlook" });
 
 Explicit CLI/API args override profile values.
 
-- **Taurifier:** [github.com/HELIX-Origin-Dev/taurifier](https://github.com/HELIX-Origin-Dev/taurifier)
+- **Taurifier:** [github.com/HELIX-Origin-Dev/Taurifier](https://github.com/HELIX-Origin-Dev/Taurifier)
 - **HELIX Origin Portal:** [www.helix-origin.club](https://www.helix-origin.club/)
 
 ## Profiles
